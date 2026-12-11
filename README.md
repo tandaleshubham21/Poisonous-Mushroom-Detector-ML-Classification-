@@ -3,6 +3,8 @@
 # 🍄 Mushroom Toxicity Classification
 **Python · Exploratory Data Analysis · Supervised Learning**
 
+**Portfolio owner & maintainer: [Shubham Tandale](https://github.com/tandaleshubham21)**
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
@@ -53,4 +55,4 @@ Record exact held-out metrics, compare categorical encoding methods, check data 
 
 ---
 
-**Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
+**Maintained by Shubham Tandale** · [More analytics projects](https://github.com/tandaleshubham21)
